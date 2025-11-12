@@ -105,7 +105,7 @@ class AdminDashboardScreen extends ConsumerWidget {
                         Icon(Icons.category, color: AppColor.yellow, size: 30),
                         SizedBox(height: 8),
                         Text(
-                          '12',
+                          '2',
                           style: TextStyle(
                             fontSize: 24,
                             fontWeight: FontWeight.bold,
@@ -138,7 +138,7 @@ class AdminDashboardScreen extends ConsumerWidget {
                         Icon(Icons.inventory, color: AppColor.blue400, size: 30),
                         SizedBox(height: 8),
                         Text(
-                          '48',
+                          '9',
                           style: TextStyle(
                             fontSize: 24,
                             fontWeight: FontWeight.bold,

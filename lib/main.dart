@@ -20,15 +20,25 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Gold & Silver',
-      theme: AppTheme.lightTheme,
-      darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.dark,
-      debugShowCheckedModeBanner: false,
-      onGenerateRoute: AppNavigator.generateRoutes,
-      scaffoldMessengerKey: AppNavigator.scaffoldMessengerKey,
-      navigatorKey: AppNavigator.navigatorKey,
+    // return Listener(
+    //     behavior: HitTestBehavior.translucent,
+    //     onPointerDown: (_) {
+    //       FocusManager.instance.primaryFocus?.unfocus();
+    //     },
+    return GestureDetector(
+      onTap: () {
+        FocusManager.instance.primaryFocus?.unfocus();
+      },
+      child: MaterialApp(
+        title: 'Gold & Silver',
+        theme: AppTheme.lightTheme,
+        darkTheme: AppTheme.darkTheme,
+        themeMode: ThemeMode.dark,
+        debugShowCheckedModeBanner: false,
+        onGenerateRoute: AppNavigator.generateRoutes,
+        scaffoldMessengerKey: AppNavigator.scaffoldMessengerKey,
+        navigatorKey: AppNavigator.navigatorKey,
+      ),
     );
   }
 }

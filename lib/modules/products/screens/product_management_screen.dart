@@ -19,8 +19,6 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
   final categories = [
     {'name': 'Gold', 'icon': Icons.star, 'color': AppColor.yellow},
     {'name': 'Silver', 'icon': Icons.circle, 'color': AppColor.gray400},
-    {'name': 'Diamond', 'icon': Icons.diamond, 'color': AppColor.blue400},
-    {'name': 'Platinum', 'icon': Icons.auto_awesome, 'color': AppColor.gray700},
   ];
 
   final Map<String, List<Map<String, dynamic>>> categoryProducts = {
@@ -32,12 +30,6 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
     'Silver': [
       {'name': 'Silver Chain', 'weight': '12g', 'buyingPrice': '1500', 'sellingPrice': '1800'},
       {'name': 'Silver Ring', 'weight': '6g', 'buyingPrice': '750', 'sellingPrice': '900'},
-    ],
-    'Diamond': [
-      {'name': 'Diamond Ring', 'weight': '3g', 'buyingPrice': '85000', 'sellingPrice': '95000'},
-    ],
-    'Platinum': [
-      {'name': 'Platinum Chain', 'weight': '8g', 'buyingPrice': '32000', 'sellingPrice': '35000'},
     ],
   };
 
@@ -94,17 +86,7 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
           tabAlignment: TabAlignment.start,
           tabs: categories.map((category) {
             return Tab(
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(
-                    category['icon'] as IconData,
-                    size: 18,
-                  ),
-                  const SizedBox(width: 8),
-                  Text(category['name'] as String),
-                ],
-              ),
+              child: Text(category['name'] as String),
             );
           }).toList(),
         ),
@@ -122,20 +104,6 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
               children: [
                 Row(
                   children: [
-                    Container(
-                      width: 40,
-                      height: 40,
-                      decoration: BoxDecoration(
-                        color: (category['color'] as Color).withOpacity(0.2),
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Icon(
-                        category['icon'] as IconData,
-                        color: category['color'] as Color,
-                        size: 24,
-                      ),
-                    ),
-                    const SizedBox(width: 12),
                     Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -177,7 +145,7 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
                 ),
                 
                 const SizedBox(height: 24),
-                
+
                 if (products.isEmpty)
                   Center(
                     child: Column(
@@ -228,7 +196,12 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
 
   Widget _buildProductCard(Map<String, dynamic> product, String categoryName, int index) {
     return Container(
-      padding: EdgeInsets.all(AppDimens.primaryPadding),
+      padding: EdgeInsets.only(
+        bottom: AppDimens.primaryPadding,
+        left: AppDimens.primaryPadding,
+        right: AppDimens.primaryPadding,
+        top: AppDimens.padding6,
+      ),
       decoration: BoxDecoration(
         color: AppColor.signInInformationBGColor,
         borderRadius: BorderRadius.circular(AppDimens.radius16),
@@ -311,7 +284,11 @@ class _ProductManagementScreenState extends ConsumerState<ProductManagementScree
                         fontWeight: FontWeight.w600,
                       ),
                       keyboardType: TextInputType.number,
-                      inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                      inputFormatters: [
+                        FilteringTextInputFormatter.allow(
+                          RegExp(r'^\d*\.?\d{0,2}'),
+                        ),
+                      ],
                       decoration: InputDecoration(
                         prefix: const Text(
                           '৳',

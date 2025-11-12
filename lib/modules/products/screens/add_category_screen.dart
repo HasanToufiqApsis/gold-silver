@@ -71,24 +71,24 @@ class _AddCategoryScreenState extends ConsumerState<AddCategoryScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // Preview
-              Center(
-                child: Container(
-                  width: 100,
-                  height: 100,
-                  decoration: BoxDecoration(
-                    color: _selectedColor.withOpacity(0.2),
-                    borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: _selectedColor, width: 2),
-                  ),
-                  child: Icon(
-                    _selectedIcon,
-                    color: _selectedColor,
-                    size: 50,
-                  ),
-                ),
-              ),
-              
-              const SizedBox(height: 40),
+              // Center(
+              //   child: Container(
+              //     width: 100,
+              //     height: 100,
+              //     decoration: BoxDecoration(
+              //       color: _selectedColor.withOpacity(0.2),
+              //       borderRadius: BorderRadius.circular(20),
+              //       border: Border.all(color: _selectedColor, width: 2),
+              //     ),
+              //     child: Icon(
+              //       _selectedIcon,
+              //       color: _selectedColor,
+              //       size: 50,
+              //     ),
+              //   ),
+              // ),
+              //
+              // const SizedBox(height: 40),
               
               // Category Name
               const Text(
@@ -131,57 +131,55 @@ class _AddCategoryScreenState extends ConsumerState<AddCategoryScreen> {
                 },
               ),
               
-              const SizedBox(height: 30),
-              
               // Select Icon
-              const Text(
-                'Select Icon',
-                style: TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w500,
-                  color: Colors.white,
-                ),
-              ),
+              // const Text(
+              //   'Select Icon',
+              //   style: TextStyle(
+              //     fontSize: 16,
+              //     fontWeight: FontWeight.w500,
+              //     color: Colors.white,
+              //   ),
+              // ),
+              //
+              // const SizedBox(height: 16),
+              //
+              // Wrap(
+              //   spacing: 12,
+              //   runSpacing: 12,
+              //   children: _icons.map((icon) {
+              //     final isSelected = _selectedIcon == icon;
+              //     return GestureDetector(
+              //       onTap: () {
+              //         setState(() {
+              //           _selectedIcon = icon;
+              //         });
+              //       },
+              //       child: Container(
+              //         width: 50,
+              //         height: 50,
+              //         decoration: BoxDecoration(
+              //           color: isSelected
+              //               ? _selectedColor.withOpacity(0.2)
+              //               : AppColor.signInInTextFieldBGColor,
+              //           borderRadius: BorderRadius.circular(12),
+              //           border: Border.all(
+              //             color: isSelected
+              //                 ? _selectedColor
+              //                 : AppColor.signInInTextFieldBorderColor,
+              //             width: isSelected ? 2 : 1,
+              //           ),
+              //         ),
+              //         child: Icon(
+              //           icon,
+              //           color: isSelected ? _selectedColor : AppColor.textFieldHintColor,
+              //           size: 24,
+              //         ),
+              //       ),
+              //     );
+              //   }).toList(),
+              // ),
               
-              const SizedBox(height: 16),
-              
-              Wrap(
-                spacing: 12,
-                runSpacing: 12,
-                children: _icons.map((icon) {
-                  final isSelected = _selectedIcon == icon;
-                  return GestureDetector(
-                    onTap: () {
-                      setState(() {
-                        _selectedIcon = icon;
-                      });
-                    },
-                    child: Container(
-                      width: 50,
-                      height: 50,
-                      decoration: BoxDecoration(
-                        color: isSelected 
-                            ? _selectedColor.withOpacity(0.2)
-                            : AppColor.signInInTextFieldBGColor,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(
-                          color: isSelected 
-                              ? _selectedColor 
-                              : AppColor.signInInTextFieldBorderColor,
-                          width: isSelected ? 2 : 1,
-                        ),
-                      ),
-                      child: Icon(
-                        icon,
-                        color: isSelected ? _selectedColor : AppColor.textFieldHintColor,
-                        size: 24,
-                      ),
-                    ),
-                  );
-                }).toList(),
-              ),
-              
-              const SizedBox(height: 30),
+              const SizedBox(height: 20),
               
               // Select Color
               const Text(
