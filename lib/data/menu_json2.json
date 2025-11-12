@@ -1,0 +1,239 @@
+{
+  "dashboard": [
+    {
+      "id": 1,
+      "parent_menu_id": 0,
+      "menu_name": "home_appbar",
+      "can_view": 1,
+      "child": [
+        {
+          "id": 4,
+          "parent_menu_id": 1,
+          "menu_name": "profile",
+          "can_view": 1
+        },
+        {
+          "id": 5,
+          "parent_menu_id": 1,
+          "menu_name": "notification",
+          "can_view": 1
+        },
+        {
+          "id": 6,
+          "parent_menu_id": 1,
+          "menu_name": "sync",
+          "can_view": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_menu_id": 0,
+      "menu_name": "home_page",
+      "can_view": 1,
+      "child": [
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "dashboard",
+          "can_view": 1
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "efficiency_tracker",
+          "can_view": 1
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "visit_analytics",
+          "can_view": 1
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "task_manager",
+          "can_view": 1,
+          "child": [
+            {
+              "menu_name": "create_visit_plan",
+              "id": 7,
+              "parent_menu_id": 2,
+              "can_view": 1,
+              "child": [
+                {
+                  "menu_name": "dealer",
+                  "id": 7,
+                  "parent_menu_id": 2,
+                  "can_view": 1
+                },
+                {
+                  "menu_name": "showroom",
+                  "id": 7,
+                  "parent_menu_id": 2,
+                  "can_view": 1
+                },
+                {
+                  "menu_name": "customer",
+                  "id": 7,
+                  "parent_menu_id": 2,
+                  "can_view": 1
+                },
+                {
+                  "menu_name": "warehouse",
+                  "id": 7,
+                  "parent_menu_id": 2,
+                  "can_view": 1
+                },
+                {
+                  "menu_name": "miscellaneous",
+                  "id": 7,
+                  "parent_menu_id": 2,
+                  "can_view": 1
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "manage_visit_plan",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "reschedule_visit_plan",
+              "can_view": 1,
+              "child": [
+
+              ]
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "my_task",
+              "can_view": 1
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "my_boundary",
+          "can_view": 1,
+          "child": [
+            {
+              "menu_name": "ff_location_mapping",
+              "id": 7,
+              "parent_menu_id": 2,
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "showroom_mapping",
+              "can_view": 1
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "lead_management",
+          "can_view": null
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "visit_planning",
+          "can_view": 1,
+          "child": [
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "allocated_list",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "assigned_list",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "task_status",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "pending_approval",
+              "can_view": 1
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "parent_menu_id": 2,
+          "menu_name": "feedback",
+          "can_view": 1,
+          "child": [
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "create",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "received",
+              "can_view": 1
+            },
+            {
+              "id": 7,
+              "parent_menu_id": 2,
+              "menu_name": "given",
+              "can_view": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "parent_menu_id": 0,
+      "menu_name": "home_nav_bar",
+      "can_view": 1,
+      "child": [
+        {
+          "id": 4,
+          "parent_menu_id": 3,
+          "menu_name": "home",
+          "can_view": 1
+        },
+        {
+          "id": 5,
+          "parent_menu_id": 3,
+          "menu_name": "to_do",
+          "can_view": 1
+        },
+        {
+          "id": 6,
+          "parent_menu_id": 3,
+          "menu_name": "ta_da",
+          "can_view": 1
+        },
+        {
+          "id": 6,
+          "parent_menu_id": 3,
+          "menu_name": "profile",
+          "can_view": 1
+        }
+      ]
+    }
+  ]
+}

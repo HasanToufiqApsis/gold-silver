@@ -1,0 +1,159 @@
+{
+  "dashboard": {
+    "home_appbar": {
+      "enable": 1,
+      "sub_menu": {
+        "profile": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "notification": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "sync": {
+          "enable": 1,
+          "sub_menu": {}
+        }
+      }
+    },
+    "home_page": {
+      "enable": 1,
+      "sub_menu": {
+        "dashboard": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "efficiency_tracker": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "visit_analytics": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "task_manager": {
+          "enable": 1,
+          "sub_menu": {
+            "enable": 1,
+            "sub_menu": {
+              "create_visit_plan": {
+                "enable": 1,
+                "sub_menu": {
+                  "dealer": {
+                    "enable": 1,
+                    "sub_menu": {}
+                  },
+                  "showroom": {
+                    "enable": 1,
+                    "sub_menu": {}
+                  },
+                  "customer": {
+                    "enable": 1,
+                    "sub_menu": {}
+                  },
+                  "warehouse": {
+                    "enable": 1,
+                    "sub_menu": {}
+                  },
+                  "miscellaneous": {
+                    "enable": 1,
+                    "sub_menu": {}
+                  }
+                }
+              },
+              "manage_visit_plan": {
+                "enable": 1,
+                "sub_menu": {}
+              },
+              "reschedule_visit_plan": {
+                "enable": 1,
+                "sub_menu": {}
+              },
+              "my_task": {
+                "enable": 1,
+                "sub_menu": {}
+              }
+            }
+          }
+        },
+        "my_boundary": {
+          "enable": 1,
+          "sub_menu": {
+            "ff_location_mapping": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "showroom_mapping": {
+              "enable": 1,
+              "sub_menu": {}
+            }
+          }
+        },
+        "lead_management": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "visit_planning": {
+          "enable": 1,
+          "sub_menu": {
+            "allocated_list": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "assigned_list": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "task_status": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "pending_approval": {
+              "enable": 1,
+              "sub_menu": {}
+            }
+          }
+        },
+        "feedback": {
+          "enable": 1,
+          "sub_menu": {
+            "create": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "received": {
+              "enable": 1,
+              "sub_menu": {}
+            },
+            "given": {
+              "enable": 1,
+              "sub_menu": {}
+            }
+          }
+        }
+      }
+    },
+    "home_nav_bar": {
+      "enable": 1,
+      "sub_menu": {
+        "home": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "to_do": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "ta_da": {
+          "enable": 1,
+          "sub_menu": {}
+        },
+        "profile": {
+          "enable": 1,
+          "sub_menu": {}
+        }
+      }
+    }
+  }
+}
