@@ -4,7 +4,7 @@ class AppDimens{
   AppDimens._();
 
   ///padding
-  static const primaryPadding = 28.0;
+  static const primaryPadding = 16.0;
   static const padding2 = 2.0;
   static const padding4 = 4.0;
   static const padding6 = 6.0;

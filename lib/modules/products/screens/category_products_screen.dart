@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../navigators/app_navigator.dart';
+import '../../../navigators/route_names.dart';
 import '../../../resources/app_color.dart';
 import '../../../resources/app_dimens.dart';
 
@@ -183,8 +185,7 @@ class CategoryProductsScreen extends ConsumerWidget {
                       ),
                       
                       const SizedBox(height: 16),
-                      
-                      // Prices
+
                       Row(
                         children: [
                           Expanded(
@@ -259,14 +260,15 @@ class CategoryProductsScreen extends ConsumerWidget {
             ),
             
             const SizedBox(height: 30),
-            
-            // Add New Product Button
+
             SizedBox(
               width: double.infinity,
               height: 56,
               child: OutlinedButton.icon(
                 onPressed: () {
-                  // Add new product
+                  AppNavigator.navigatorKey.currentState?.pushNamed(
+                    RouteNames.categoryProductsScreen,
+                  );
                 },
                 style: OutlinedButton.styleFrom(
                   side: const BorderSide(color: AppColor.blue400, width: 2),

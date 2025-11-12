@@ -193,15 +193,15 @@ class AdminDashboardScreen extends ConsumerWidget {
                   },
                 ),
                 
-                DashboardCard(
-                  title: 'Price Management',
-                  subtitle: 'Update buying & selling prices',
-                  icon: Icons.attach_money,
-                  color: AppColor.green500,
-                  onTap: () {
-                    // Navigate to price management
-                  },
-                ),
+                // DashboardCard(
+                //   title: 'Price Management',
+                //   subtitle: 'Update buying & selling prices',
+                //   icon: Icons.attach_money,
+                //   color: AppColor.green500,
+                //   onTap: () {
+                //     // Navigate to price management
+                //   },
+                // ),
                 
                 DashboardCard(
                   title: 'Announcements',
@@ -215,15 +215,15 @@ class AdminDashboardScreen extends ConsumerWidget {
                   },
                 ),
                 
-                DashboardCard(
-                  title: 'User Management',
-                  subtitle: 'View all registered users',
-                  icon: Icons.people,
-                  color: AppColor.red500,
-                  onTap: () {
-                    // Navigate to user management
-                  },
-                ),
+                // DashboardCard(
+                //   title: 'User Management',
+                //   subtitle: 'View all registered users',
+                //   icon: Icons.people,
+                //   color: AppColor.red500,
+                //   onTap: () {
+                //     // Navigate to user management
+                //   },
+                // ),
               ],
             ),
           ],
